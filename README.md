@@ -2,7 +2,7 @@
 
 受信内部使用的内存 UTXO 分配池。两个进项：WoC 可用 UTXO、宿主交付的当前钱包可用 P2PKH UTXO；分配即冻结，只有调用者主动释放才回池。成功找零立即可分配，不等待 WoC。
 
-- TypeScript：`typescript/src/`，npm 包 `keymaster-utxo-manager`；构建：`cd typescript && npm install && npm run build`。
+- TypeScript：`typescript/src/`，npm 包 `keymaster-utxo-manager`；构建：`cd typescript && pnpm install && pnpm run build`。
 - Go：根 module `github.com/bsv8/keymaster.cc-utxo-manager`，导入 `.../utxo`；构建：`go build ./...`。
 - 无运行时依赖。调用者负责身份、并发串行、构建、签名、广播和结果判断。核心不做许可、签名验证、mempool 追踪、冲突取证或持久化恢复。
 

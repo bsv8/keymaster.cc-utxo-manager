@@ -1,5 +1,6 @@
 {
   "name": "keymaster-utxo-manager",
+  "packageManager": "pnpm@11.5.1",
   "version": "0.7.0",
   "description": "Memory-only UTXO allocation pool for trusted callers. No runtime dependencies.",
   "type": "module",
